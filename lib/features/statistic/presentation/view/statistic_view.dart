@@ -1,8 +1,8 @@
-import 'package:ecommerce/core/styles/app_text_styles.dart';
-import 'package:ecommerce/core/widgets/custom_icon.dart';
-import 'package:ecommerce/core/widgets/spacer.dart';
-import 'package:ecommerce/features/statistic/presentation/view/widgets/dual_barchart.dart';
-import 'package:ecommerce/features/statistic/presentation/view/widgets/statistic_card_action_grid_view.dart';
+import 'package:my_finance/core/styles/app_text_styles.dart';
+import 'package:my_finance/core/widgets/custom_icon.dart';
+import 'package:my_finance/core/widgets/spacer.dart';
+import 'package:my_finance/features/statistic/presentation/view/widgets/dual_barchart.dart';
+import 'package:my_finance/features/statistic/presentation/view/widgets/statistic_card_action_grid_view.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 

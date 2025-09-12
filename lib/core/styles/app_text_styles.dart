@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:ecommerce/core/styles/app_colors.dart';
+import 'package:my_finance/core/styles/app_colors.dart';
 
 class AppTextStyles {
   static final TextStyle heading = TextStyle(
@@ -35,5 +35,4 @@ class AppTextStyles {
     fontWeight: FontWeight.w600,
     color: AppColors.darkGray,
   );
-
 }

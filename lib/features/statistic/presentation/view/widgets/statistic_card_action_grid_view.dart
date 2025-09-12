@@ -1,4 +1,4 @@
-import 'package:ecommerce/features/home/presentation/view/widgets/action_card.dart';
+import 'package:my_finance/features/home/presentation/view/widgets/action_card.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:font_awesome_flutter/font_awesome_flutter.dart';
@@ -29,7 +29,7 @@ class StatisticCardActionGridView extends StatelessWidget {
         mainAxisSpacing: 8.sp,
         crossAxisSpacing: 16.sp,
         childAspectRatio: 156 / 140, // (width / height)
-),
+      ),
       itemCount: actions.length,
       itemBuilder: (context, index) {
         final action = actions[index];

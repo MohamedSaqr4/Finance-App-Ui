@@ -1,8 +1,8 @@
-import 'package:ecommerce/core/styles/app_colors.dart';
-import 'package:ecommerce/features/all_cards/presentation/view/all_cards_view.dart';
-import 'package:ecommerce/features/home/presentation/view/home_view.dart';
-import 'package:ecommerce/features/profile/presentation/view/profile_view.dart';
-import 'package:ecommerce/features/statistic/presentation/view/statistic_view.dart';
+import 'package:my_finance/core/styles/app_colors.dart';
+import 'package:my_finance/features/all_cards/presentation/view/all_cards_view.dart';
+import 'package:my_finance/features/home/presentation/view/home_view.dart';
+import 'package:my_finance/features/profile/presentation/view/profile_view.dart';
+import 'package:my_finance/features/statistic/presentation/view/statistic_view.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:font_awesome_flutter/font_awesome_flutter.dart';

@@ -1,4 +1,4 @@
-import 'package:ecommerce/core/styles/app_text_styles.dart';
+import 'package:my_finance/core/styles/app_text_styles.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 
@@ -24,7 +24,6 @@ class CustomTextField extends StatelessWidget {
         contentPadding: EdgeInsets.symmetric(vertical: 16.h),
         labelText: labelText ?? '',
         labelStyle: AppTextStyles.grey12w500.copyWith(fontSize: 14.sp),
-        
       ),
     );
   }

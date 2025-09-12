@@ -1,14 +1,14 @@
-import 'package:ecommerce/core/routes/app_routes_config.dart';
-import 'package:ecommerce/core/styles/app_themes.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:my_finance/core/routes/app_routes_config.dart';
+import 'package:my_finance/core/styles/app_themes.dart';
 
 void main() {
-  runApp(const Ecommerce());
+  runApp(const MyFinance());
 }
 
-class Ecommerce extends StatelessWidget {
-  const Ecommerce({super.key});
+class MyFinance extends StatelessWidget {
+  const MyFinance({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -19,7 +19,7 @@ class Ecommerce extends StatelessWidget {
       builder: (context, child) {
         return MaterialApp.router(
           debugShowCheckedModeBanner: false,
-          title: 'Ecommerce App',
+          title: 'My Finance',
           theme: AppThemes.lightTheme,
           routerConfig: appRouter,
         );

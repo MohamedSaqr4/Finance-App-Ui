@@ -1,13 +1,13 @@
-import 'package:ecommerce/core/routes/app_routes.dart';
-import 'package:ecommerce/features/authentication/presentation/view/create_new_password_view.dart';
-import 'package:ecommerce/features/authentication/presentation/view/forgot_password_view.dart';
-import 'package:ecommerce/features/home/presentation/view/home_view.dart';
-import 'package:ecommerce/features/authentication/presentation/view/login_view.dart';
-import 'package:ecommerce/features/authentication/presentation/view/otp_verification_view.dart';
-import 'package:ecommerce/features/authentication/presentation/view/password_changed_view.dart';
-import 'package:ecommerce/features/authentication/presentation/view/register_view.dart';
-import 'package:ecommerce/features/main_navigation/main_navigation_views.dart';
-import 'package:ecommerce/features/on_boarding/presentation/view/on_boarding_view.dart';
+import 'package:my_finance/core/routes/app_routes.dart';
+import 'package:my_finance/features/authentication/presentation/view/create_new_password_view.dart';
+import 'package:my_finance/features/authentication/presentation/view/forgot_password_view.dart';
+import 'package:my_finance/features/home/presentation/view/home_view.dart';
+import 'package:my_finance/features/authentication/presentation/view/login_view.dart';
+import 'package:my_finance/features/authentication/presentation/view/otp_verification_view.dart';
+import 'package:my_finance/features/authentication/presentation/view/password_changed_view.dart';
+import 'package:my_finance/features/authentication/presentation/view/register_view.dart';
+import 'package:my_finance/features/main_navigation/main_navigation_views.dart';
+import 'package:my_finance/features/on_boarding/presentation/view/on_boarding_view.dart';
 import 'package:go_router/go_router.dart';
 
 final GoRouter appRouter =
@@ -48,5 +48,4 @@ final GoRouter appRouter =
     path: AppRoutes.home,
     builder: (context, state) => const HomeView(),
   ),
-  
 ]);

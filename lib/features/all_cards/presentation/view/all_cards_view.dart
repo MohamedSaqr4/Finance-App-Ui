@@ -1,8 +1,8 @@
-import 'package:ecommerce/core/styles/app_colors.dart';
-import 'package:ecommerce/core/styles/app_text_styles.dart';
-import 'package:ecommerce/core/widgets/custom_icon.dart';
-import 'package:ecommerce/core/widgets/spacer.dart';
-import 'package:ecommerce/features/home/presentation/view/widgets/item_card.dart';
+import 'package:my_finance/core/styles/app_colors.dart';
+import 'package:my_finance/core/styles/app_text_styles.dart';
+import 'package:my_finance/core/widgets/custom_icon.dart';
+import 'package:my_finance/core/widgets/spacer.dart';
+import 'package:my_finance/features/home/presentation/view/widgets/item_card.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 
@@ -20,7 +20,7 @@ class AllCardsView extends StatelessWidget {
             padding: EdgeInsets.symmetric(horizontal: 24.w),
             child: Column(
               children: [
-               const HeightSpace(16),
+                const HeightSpace(16),
                 Row(
                   mainAxisAlignment: MainAxisAlignment.spaceBetween,
                   children: [

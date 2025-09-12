@@ -1,7 +1,8 @@
-import 'package:ecommerce/core/styles/app_colors.dart';
-import 'package:ecommerce/core/styles/app_text_styles.dart';
+import 'package:my_finance/core/styles/app_colors.dart';
+import 'package:my_finance/core/styles/app_text_styles.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+
 class ActionCard extends StatelessWidget {
   final String title;
   final String subtitle;

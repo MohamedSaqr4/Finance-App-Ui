@@ -1,7 +1,7 @@
-import 'package:ecommerce/core/widgets/spacer.dart';
-import 'package:ecommerce/features/home/presentation/view/widgets/card_action_grid_view.dart';
-import 'package:ecommerce/features/home/presentation/view/widgets/item_card_carousel.dart';
-import 'package:ecommerce/features/home/presentation/view/widgets/welcome_user_header.dart';
+import 'package:my_finance/core/widgets/spacer.dart';
+import 'package:my_finance/features/home/presentation/view/widgets/card_action_grid_view.dart';
+import 'package:my_finance/features/home/presentation/view/widgets/item_card_carousel.dart';
+import 'package:my_finance/features/home/presentation/view/widgets/welcome_user_header.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 

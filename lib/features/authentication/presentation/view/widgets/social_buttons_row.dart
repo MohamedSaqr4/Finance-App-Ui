@@ -1,6 +1,6 @@
-import 'package:ecommerce/features/authentication/presentation/view/widgets/social_button.dart';
+import 'package:my_finance/features/authentication/presentation/view/widgets/social_button.dart';
 import 'package:flutter/material.dart';
-import 'package:ecommerce/core/styles/app_assets.dart';
+import 'package:my_finance/core/styles/app_assets.dart';
 
 class SocialButtonsRow extends StatelessWidget {
   const SocialButtonsRow(
